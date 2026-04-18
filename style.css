@@ -1,0 +1,65 @@
+/* Шаг 3: Стиль для body (шрифт и размер) */
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+/* Шаг 4: Стиль для header (цвет фона) */
+header {
+    background-color: #003366; /* Темно-синий для строгого стиля */
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* Шаг 5: Стиль для nav (цвет фона) */
+nav {
+    background-color: #f0f0f0; /* Светло-серый фон */
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+/* Шаг 6: Стиль для main (фон и размер шрифта) */
+main {
+    background-color: #ffffff; /* Белый фон */
+    font-size: 20px;
+    padding: 30px;
+    min-height: 300px;
+}
+
+/* Шаг 7: Стиль для footer (цвет фона) */
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Шаг 8: Стиль для li (отображение и ширина) */
+li {
+    display: inline-block; 
+    width: 30%; 
+    text-align: center;
+    list-style-type: none;
+}
+
+/* Шаг 9: Стиль для h1 (выравнивание, шрифт и цвет) */
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: #ffcc00; /* Золотистый цвет, отличный контраст с темно-синим */
+}
+
+/* Шаг 10: Стиль для p (высота строки) */
+p {
+    line-height: 1.8;
+}
+
+/* Дополнительно: чтобы ссылки в меню выглядели аккуратно */
+a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
